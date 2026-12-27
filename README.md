@@ -16,7 +16,7 @@ A private log of your YouTube watching in Brave (or any Chromium browser). It re
 3. Click **Load unpacked** and choose this folder (the one containing `manifest.json`)
 4. Click the puzzle-piece icon and **pin** "YouTube Watch Log"
 
-## For any other Chromium-based browser ** go to extensions ** and there follow the rest of the settings. 
+## For any other Chromium-based browser **go to extensions** and there follow the rest of the settings. 
 YouTube tabs that are already open are picked up automatically. Click the icon for today's summary, **Open dashboard** for everything else.
 
 ## The dashboard (seven pages, light or dark)
