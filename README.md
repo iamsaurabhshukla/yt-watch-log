@@ -40,7 +40,7 @@ Works through the standard unpacked-extension installation supported by Chromium
 4. Select the `yt-watch-log` folder containing `manifest.json`.
 5. Pin **YouTube Watch Log** to your browser toolbar.
 
-For other Chromium browsers, open the browser's Extensions settings and enable Developer mode.
+## For other Chromium browsers, open the browser's  ## Extensions settings and enable Developer mode.
 
 YouTube tabs that are already open are picked up automatically. Click the extension icon for today's summary and select **Open dashboard** for everything else.
 
