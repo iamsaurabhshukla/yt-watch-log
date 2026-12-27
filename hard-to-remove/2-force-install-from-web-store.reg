@@ -1,0 +1,8 @@
+Windows Registry Editor Version 5.00
+
+; ONLY after publishing to the Chrome Web Store. Replace EXTENSION_ID_HERE (32 letters) first.
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\BraveSoftware\Brave\ExtensionInstallForcelist]
+"1"="EXTENSION_ID_HERE;https://clients2.google.com/service/update2/crx"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\BraveSoftware\Brave]
+"DeveloperToolsAvailability"=dword:00000002

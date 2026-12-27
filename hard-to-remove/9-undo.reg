@@ -1,0 +1,11 @@
+Windows Registry Editor Version 5.00
+
+; Undo (administrator).
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Policies\BraveSoftware\Brave\ExtensionInstallForcelist]
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\BraveSoftware\Brave]
+"IncognitoModeAvailability"=-
+"TorDisabled"=-
+"BrowserGuestModeEnabled"=-
+"BrowserAddPersonEnabled"=-
+"DeveloperToolsAvailability"=-

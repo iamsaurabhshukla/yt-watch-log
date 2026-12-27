@@ -1,0 +1,8 @@
+Windows Registry Editor Version 5.00
+
+; Closes the easy ways around the lock. Import as ADMINISTRATOR, then restart Brave.
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\BraveSoftware\Brave]
+"IncognitoModeAvailability"=dword:00000001
+"TorDisabled"=dword:00000001
+"BrowserGuestModeEnabled"=dword:00000000
+"BrowserAddPersonEnabled"=dword:00000000
